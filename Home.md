@@ -1,11 +1,10 @@
 Welcome to the ESP8266 wiki!
 
-直接去csdn看吧。
 
 本文资料及工具地址：[https://github.com/CQUPTLei/ESP8266](https://github.com/CQUPTLei/ESP8266)
 
 
-@[TOC]( )
+
 # 一、基本关系
 
 ## 1.1 ESP8266 芯片 和 ESP 12F 模组
@@ -20,18 +19,20 @@ ESP8266和ESP-12F是紧密相关的概念：
 
 
 这是ESP8266**芯片**：
-![在这里插入图片描述](https://img-blog.csdnimg.cn/1b20bdba64794e9196d75aec699608c4.png =250x)
+
+<img src="https://img-blog.csdnimg.cn/1b20bdba64794e9196d75aec699608c4.png" alt="Image" width="300" height="200">
 
 
 
 这是ESP 12F**模组**：
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/16c4b125081441e485ed7b7d23fa4b6a.png =300x)
 
+
+<img src="https://img-blog.csdnimg.cn/16c4b125081441e485ed7b7d23fa4b6a.png" alt="Image" width="300" height="200">
 
 这是ESP 8266**开发板**：
-![在这里插入图片描述](https://img-blog.csdnimg.cn/7a523351fbda480bafd2f1d3be7f315b.png =300x)
 
+<img src="https://img-blog.csdnimg.cn/7a523351fbda480bafd2f1d3be7f315b.png" alt="Image" width="300" height="200">
 
 这样的情况很常见，比如stm32芯片和开发板；w800芯片和neptune开发板等等。
 
@@ -74,7 +75,9 @@ ESP8266和ESP-12F是紧密相关的概念：
 
 开发板大概像下图这样，当然具体的设计每家厂商会有一些区别。你也可以自己设计板子。
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/747c03e8a6aa479db4439bd3e9601219.png =580x)
+
+
+<img src="https://img-blog.csdnimg.cn/747c03e8a6aa479db4439bd3e9601219.png" alt="Image" width="500" >
 
 先来看看ESP 12F模组参数。
 
@@ -86,7 +89,9 @@ ESP8266和ESP-12F是紧密相关的概念：
 
 ESP-12F Wi-Fi 模块支持标准的 `IEEE802.11 b/g/n` 协议，**完整的TCP/IP 协议栈**。用户可以使用该模块为现有的设备添加联网功能，也可以构建独立的网络控制器。ESP8266 是高性能无线 SoC，以最低成本提供最大实用性，为Wi-Fi 功能嵌入其他系统提供无限可能。
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/943c602fafeb486ca404134581c9dabb.png =600x)
+
+<img src="https://img-blog.csdnimg.cn/943c602fafeb486ca404134581c9dabb.png" alt="Image" width="600" >
+
 模组的接口不少，既可以自己编程，使用该模组作为主控芯片；也可以与其他MCU搭配，常见的是ESP 12F为stm32提供联网功能。
 
 
@@ -107,7 +112,10 @@ ESP-12F Wi-Fi 模块支持标准的 `IEEE802.11 b/g/n` 协议，**完整的TCP/I
 
 
 **参数：**
-![在这里插入图片描述](https://img-blog.csdnimg.cn/21b1b66fcd604432bc063ef240e05a40.png =550x)
+
+<img src="https://img-blog.csdnimg.cn/21b1b66fcd604432bc063ef240e05a40.png" alt="Image" width="550" >
+
+
 Flash是32M哦。
 
 ## 2.2 ESP8266 开发板
@@ -116,7 +124,8 @@ Flash是32M哦。
 
 不一样的可能就是USB附近的那个芯片了，有的是ch340的有的是cp2102或者其他，连接电脑的时候下载对应的驱动就行了。
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/b21094785e1d4e5eb9820848142bde09.png =300x)
+
+<img src="https://img-blog.csdnimg.cn/b21094785e1d4e5eb9820848142bde09.png" alt="Image" width="300" >
 
 
 # 三、固件与固件下载
@@ -191,11 +200,14 @@ ESP8266的内存包括32 KiB指令RAM，32 KiB指令缓存RAM，80 KiB用户数�
 固件自己去官网下载即可，可能会更新的。
 
 比如我下载的是安信可提供的MQTT透传固件。
-![在这里插入图片描述](https://img-blog.csdnimg.cn/75938547765d4073b85b42ef6bab5ed9.png =600x)
+
+<img src="https://img-blog.csdnimg.cn/75938547765d4073b85b42ef6bab5ed9.png" alt="Image" width="600" >
 
 
 **引脚连接：**
-![在这里插入图片描述](https://img-blog.csdnimg.cn/dc9082ca342c444ebab620b107567289.png =700x)
+
+<img src="https://img-blog.csdnimg.cn/dc9082ca342c444ebab620b107567289.png" alt="Image" width="700" >
+
 UART 0已经与开发板上的USB相连了，可以直接使用USB连接电脑，也可以使用杜邦线连接UART的引脚，使用串口转USB模块连接电脑，其实是一回事。（记得用数据线，而不是劣质的电源线）
 
 
@@ -204,11 +216,16 @@ UART 0已经与开发板上的USB相连了，可以直接使用USB连接电脑�
 （1）打开Flash下载工具：选择 Developer Mode
 
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/05133716cf184fcbb48bd08881956b1f.png)
+
+
 （2）选择你刚刚下载的固件，设置地址为0x0，选择com口，其他的参考下图。点击start即可。
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/a18f160fbb64415a94c365f376dc916d.png =500x)
+<img src="https://img-blog.csdnimg.cn/a18f160fbb64415a94c365f376dc916d.png" alt="Image" width="500" >
+
 有的固件有多个bin文件，你需要根据他的配置文件设置：
-![在这里插入图片描述](https://img-blog.csdnimg.cn/ceef65b81da74bcc89bc420d8f08722f.png =600x)
+
+<img src="https://img-blog.csdnimg.cn/ceef65b81da74bcc89bc420d8f08722f.png" alt="Image" width="600" >
+
 可以参考我提供的资料的：**ESP_AT指令指南**操作。
 
 
@@ -219,13 +236,14 @@ UART 0已经与开发板上的USB相连了，可以直接使用USB连接电脑�
 
 默认的数据位设置为8位（8 data bits），停止位设置为1位（1 stop bit），校验位设置为无校验位（no parity），波特率115200。
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/970a97bcc8ae48f3880d169ed161da0d.png =800x)
+<img src="https://img-blog.csdnimg.cn/970a97bcc8ae48f3880d169ed161da0d.png" alt="Image" width="800" >
 
 如图，初始化会输出一些乱码字符。
 
 一些测试：
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/c829521885ac457ebee2d631247e0ab1.png =800x)
+<img src="https://img-blog.csdnimg.cn/c829521885ac457ebee2d631247e0ab1.png" alt="Image" width="800" >
+
 
 
 <br>
