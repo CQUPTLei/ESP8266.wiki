@@ -1,6 +1,6 @@
 Welcome to the ESP8266 wiki!
 
-
+直接去csdn看吧。
 
 本文资料及工具地址：[https://github.com/CQUPTLei/ESP8266](https://github.com/CQUPTLei/ESP8266)
 
@@ -226,3 +226,23 @@ UART 0已经与开发板上的USB相连了，可以直接使用USB连接电脑�
 一些测试：
 
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/c829521885ac457ebee2d631247e0ab1.png =800x)
+
+
+<br>
+<hr>
+
+
+<p>
+  <font color="red" size="4">把</font>
+  <font color="orange" size="4">永</font>
+  <font color=	#1E90FF size="4">远</font>
+  <font color="green" size="4">爱</font>
+  <font color="blue" size="4">你</font>
+  <font color="indigo" size="4">写</font>
+  <font color="violet" size="4">进</font>
+  <font color="red" size="4">诗</font>
+  <font color="orange" size="4">的</font>
+  <font color=#7FFF00  size="4">结</font>
+  <font color="green" size="4">尾</font>
+  <font color=#8A2BE2 size="4">~</font>
+</p>
